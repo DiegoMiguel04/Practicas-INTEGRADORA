@@ -1,42 +1,45 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>NEXT UTXJ 2026 · Bitácora Diego Miguel Rivera Chávez</title>
-<meta name="description" content="Conclusiones personales, puntos de interés y metas del 2.º Congreso Internacional NEXT UTXJ 2026.">
-<meta name="theme-color" content="#101d33">
-<link rel="icon" href="assets/img/logo.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10110f">
+  <meta name="description" content="Bitácora personal del Congreso NEXT 2026: ponencias, aprendizajes e ideas para llevar a la práctica.">
+  <title>Bitácora personal — Congreso NEXT 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
 </head>
 <body>
-<header class="hud top">
-  <div class="brand"><img src="assets/img/logo.png" alt="2.º NEXT UTXJ Congreso Internacional 2026"><div><b>Bitácora NEXT 2026</b><span class="mono"><i class="pulse"></i>Mi bitácora · en línea</span></div></div>
-  <nav class="filter-menu" aria-label="Filtrar por día"><span class="mono filter-label">Programa</span><div class="days" id="days" role="group" aria-label="Día del congreso"></div></nav>
-  <div class="prog"><div class="segs" id="segs" aria-hidden="true"></div><div class="ctr mono" aria-live="polite"><b id="ctr">01</b> / <span id="tot">08</span></div></div>
-  <div class="acts">
-    <button id="snd" aria-pressed="false" title="Activar sonido">Sonido: off</button>
-    <button id="md">Descargar .md</button>
-    <button id="pr">Imprimir / PDF</button>
-    <button id="rs">Restaurar borrador</button>
-  </div>
-</header>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="wordmark" href="#inicio" aria-label="Bitácora personal, inicio"><span class="wordmark-icon">↗</span><span>Bitácora <span class="wordmark-light">personal</span></span></a>
+    <div class="brand-logos" aria-label="Congreso NEXT y UTXJ"><img src="images/congreso.png" alt="Congreso NEXT"><img src="images/utxj.png" alt="Universidad Tecnológica de Xicotepec de Juárez"></div>
+    <a class="header-link" href="#recorrido">Explorar recorrido <span>↓</span></a>
+  </header>
 
-<main id="stage" aria-label="Línea de tiempo del congreso">
-  <div id="bgt" aria-hidden="true"></div>
-  <div id="track"></div>
-  <div id="head" aria-hidden="true"></div>
-</main>
+  <main id="inicio">
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-copy">
+        <div class="kicker"><span class="live-dot"></span> BITÁCORA PERSONAL <span class="kicker-line"></span> UTXJ · 2026</div>
+        <h1 id="page-title">Ideas que se<br><span>quedan contigo.</span></h1>
+        <p class="hero-intro">Un recorrido por las voces, preguntas y aprendizajes que me dejó el Congreso NEXT. Cada sesión, una nueva forma de mirar lo que viene.</p>
+        <div class="author"><span class="author-mark">DM</span><span><strong>Diego Miguel Rivera Chávez</strong><small>Ingeniería en Desarrollo y Gestión de Software · 10A</small></span></div>
+      </div>
+      <aside class="hero-card" aria-label="Resumen del recorrido"><div class="orbital"><span>✳</span><i></i><b></b></div><span class="hero-card-label">UN RECORRIDO, MUCHAS IDEAS</span><strong>Aprender también es<br>encontrar tu siguiente paso.</strong><span class="hero-card-foot">23 — 27 NOVIEMBRE <i>✳</i> 2026</span></aside>
+      <div class="hero-bottom"><span>DESLIZA PARA RECORRER</span><a href="#recorrido" aria-label="Bajar al recorrido">↓</a></div>
+    </section>
 
-
-
-<aside id="panel" aria-hidden="true" aria-label="Reflexión de la actividad"></aside>
-<div id="printDoc"></div>
-<div id="toast" class="toast" role="status"></div>
-
-<script src="js/data.js"></script>
-<script src="js/app.js"></script>
+    <section class="journey wrap" id="recorrido" aria-labelledby="journey-title">
+      <div class="section-top"><div><p class="eyebrow">EL RECORRIDO</p><h2 id="journey-title">Cada charla dejó<br>algo distinto.</h2></div><p class="section-note">Ponentes, temas y reflexiones personales, reunidos en una sola línea de tiempo.</p></div>
+      <div class="toolbar"><div id="day-filters" class="day-filters" role="group" aria-label="Filtrar por día"></div><label class="search-box"><span aria-hidden="true">⌕</span><input id="session-search" type="search" placeholder="Buscar tema o ponente" aria-label="Buscar tema o ponente"></label></div>
+      <p id="result-count" class="result-count" aria-live="polite"></p>
+      <div id="timeline" class="timeline" aria-live="polite"></div>
+    </section>
+  </main>
+  <footer class="site-footer wrap"><a class="wordmark" href="#inicio"><span class="wordmark-icon">↗</span><span>Bitácora <span class="wordmark-light">personal</span></span></a><span>Congreso NEXT 2026 · Universidad Tecnológica de Xicotepec de Juárez</span><a href="#inicio" class="back-top">Volver arriba ↑</a></footer>
 </body>
 </html>

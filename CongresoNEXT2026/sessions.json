@@ -1,0 +1,474 @@
+[
+  {
+    "id": "pln-espanol",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "09:00",
+    "format": "Conferencia magistral",
+    "title": "De las Palabras a la Inteligencia Artificial: PLN en Español",
+    "speakers": [
+      {
+        "name": "Dr. Victor Giovanni Morales Trujillo",
+        "photo": "images/victor-morales.jpg"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "closed",
+    "statusLabel": "Entrada cerrada · salida bloqueada",
+    "takeaway": "El procesamiento del lenguaje natural adapta técnicas de IA al español; los matices lingüísticos y la representatividad de los datos son parte del reto.",
+    "reflection": null
+  },
+  {
+    "id": "ia-responsable",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "10:00",
+    "duration": "1 hora",
+    "format": "Conferencia magistral",
+    "title": "Innovación digital con Inteligencia Artificial responsable e inclusiva: sesgos algorítmicos, transparencia y representación equitativa",
+    "speakers": [
+      {
+        "name": "Dra. Yenny Villuendas-Rey",
+        "photo": "images/yenny-villuendas.jpg"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "ok",
+    "statusLabel": "Entrada y salida registradas",
+    "takeaway": "Me quedó la idea de que una IA no es justa automáticamente. También hay que fijarse en a quién representa y entender por qué toma sus decisiones.",
+    "reflection": {
+      "interests": [
+        "Cómo aparecen sesgos en los datos",
+        "La importancia de explicar decisiones y representar a distintos grupos"
+      ],
+      "goal": "Antes de usar IA en un proyecto, revisar quién queda representado y cómo se pueden justificar sus resultados."
+    }
+  },
+  {
+    "id": "ia-agentes",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "11:00",
+    "duration": "1 hora",
+    "format": "Conferencia magistral",
+    "title": "No se acabó el futuro: cómo trabajar con IA, LLMs y agentes sin quedarte atrás",
+    "speakers": [
+      {
+        "name": "Mtra. Erika Vilches González",
+        "photo": "images/erika-vilches.jpg"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "ok",
+    "statusLabel": "Entrada y salida registradas",
+    "takeaway": "Me llevé muchos consejos muy útiles y herramientas buenísimas que compartió. Me dieron ideas concretas para seguir aprendiendo y trabajar mejor con IA.",
+    "reflection": {
+      "interests": [
+        "Consejos para trabajar con LLMs y agentes",
+        "Herramientas prácticas que apoyan tareas de desarrollo"
+      ],
+      "goal": "Probar una herramienta de IA en mi siguiente proyecto y revisar cada resultado antes de usarlo."
+    }
+  },
+  {
+    "id": "ingenieria-social",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "13:00",
+    "duration": "1 hora",
+    "format": "Conferencia magistral",
+    "title": "Hackeando Mentes: La ingeniería Social y su impacto en México",
+    "speakers": [
+      {
+        "name": "MGTI Ricardo Luis Ignacio Sánchez",
+        "photo": "images/ricardo-sanchez.jpg"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "ok",
+    "statusLabel": "Entrada y salida registradas",
+    "takeaway": "Me hizo pensar que algunos ataques empiezan tratando de engañar a las personas, no a las computadoras. Verificar antes de responder puede evitar problemas.",
+    "reflection": {
+      "interests": [
+        "Cómo se aprovecha la confianza de las personas",
+        "El impacto de la ingeniería social en México"
+      ],
+      "goal": "Verificar enlaces y solicitudes antes de compartir datos, también en mis proyectos."
+    }
+  },
+  {
+    "id": "ama-exgoogler",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "14:00",
+    "format": "Conferencia magistral",
+    "title": "Ask Me Anything: Pregunta lo que quieras a un Ex-Googler y emprendedor en IA Responsable",
+    "speakers": [
+      {
+        "name": "Dr. Héctor Manuel Pérez Urbina",
+        "photo": "images/hector-perez.jpg"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "closed",
+    "statusLabel": "Entrada cerrada · salida bloqueada",
+    "includeInLearning": true,
+    "takeaway": "Me motivó mucho conocer su trayectoria y me dio gusto ver que es mexicano. Sus palabras me fueron muy útiles justo por lo que estaba pasando en ese momento.",
+    "reflection": {
+      "interests": [
+        "Su trayectoria en tecnología y emprendimiento",
+        "Sus consejos como profesional mexicano, que me fueron útiles en ese momento"
+      ],
+      "goal": "Tomar uno de sus consejos y convertirlo en un paso concreto para avanzar en mis metas."
+    }
+  },
+  {
+    "id": "ia-desarrollo-real",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "15:00",
+    "format": "Conferencia magistral",
+    "title": "IA en entornos de desarrollo reales",
+    "speakers": [
+      {
+        "name": "I.S.C. Irving Jahir Ramírez Flores",
+        "photo": "images/irving-ramirez.png"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "closed",
+    "statusLabel": "Entrada cerrada · salida bloqueada",
+    "takeaway": "Al integrar IA en desarrollo real, conviene comprobar el código generado, su seguridad y su adecuación al problema, en lugar de aceptar sus sugerencias sin revisión.",
+    "reflection": null
+  },
+  {
+    "id": "robot-multimodal",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "16:00",
+    "duration": "1 hora",
+    "format": "Conferencia magistral",
+    "title": "Multimodal Architecture for Mobile Robot Navigation Combining Natural Language Commands and Learning from Demonstration",
+    "speakers": [
+      {
+        "name": "Mtro. Alexander Agudelo Cardenas",
+        "photo": "images/alexander-agudelo.png"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "ok",
+    "statusLabel": "Entrada y salida registradas",
+    "takeaway": "Me pareció interesante que un robot pueda recibir indicaciones con palabras y aprender con ejemplos. Para hacerlo bien, tiene que entender lo que se le pide.",
+    "reflection": {
+      "interests": [
+        "Combinar instrucciones en lenguaje natural con demostraciones",
+        "Cómo un robot usa lo aprendido para navegar"
+      ],
+      "goal": "Investigar más sobre navegación robótica multimodal y probar un ejemplo sencillo."
+    }
+  },
+  {
+    "id": "datos-estrategia",
+    "day": "2026-11-23",
+    "date": "Lunes 23 de noviembre de 2026",
+    "time": "17:00",
+    "duration": "1 hora",
+    "format": "Conferencia magistral",
+    "title": "Análisis de datos para la toma de decisiones estratégicas",
+    "speakers": [
+      {
+        "name": "Dra. Lesly Katherin Herrera Riveros",
+        "photo": "images/lesly-herrera.png"
+      }
+    ],
+    "place": "Conferencia virtual",
+    "status": "ok",
+    "statusLabel": "Entrada y salida registradas",
+    "takeaway": "Me quedó claro que los datos ayudan a tomar decisiones, pero no hablan por sí solos. También hay que entender el contexto antes de sacar conclusiones.",
+    "reflection": {
+      "interests": [
+        "Qué datos ayudan a tomar decisiones",
+        "Por qué hay que entender el contexto y no solo mirar números"
+      ],
+      "goal": "Definir métricas útiles antes de agregar analítica a mi siguiente proyecto."
+    }
+  },
+  {
+    "id": "sonrisa",
+    "day": "2026-11-24",
+    "date": "Martes 24 de noviembre de 2026",
+    "time": "09:30",
+    "duration": "1 hora",
+    "format": "Conferencia magistral",
+    "title": "Qué nadie robe tu sonrisa",
+    "speakers": [
+      {
+        "name": "Francisco Xavier Callejas Ramírez",
+        "photo": "images/francisco-xavier.jpg"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada"
+  },
+  {
+    "id": "marcha-humana",
+    "day": "2026-11-25",
+    "date": "Miércoles 25 de noviembre de 2026",
+    "time": "09:00",
+    "duration": "50 minutos",
+    "format": "Conferencia magistral",
+    "title": "Análisis de la marcha humana basado en inteligencia artificial y ambientes virtuales",
+    "speakers": [
+      {
+        "name": "Dr. Juan Carlos González Islas",
+        "photo": "images/juan-carlos-gonzalez.png"
+      }
+    ],
+    "place": "Centro Cultural Xicotepec",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada"
+  },
+  {
+    "id": "estado-ia",
+    "day": "2026-11-25",
+    "date": "Miércoles 25 de noviembre de 2026",
+    "time": "09:50",
+    "duration": "50 minutos",
+    "format": "Conferencia magistral",
+    "title": "Estado Actual de la Inteligencia Artificial",
+    "speakers": [
+      {
+        "name": "Dr. Felix Agustín Castro Espinoza",
+        "photo": "images/felix-castro.jpg"
+      }
+    ],
+    "place": "Centro Cultural Xicotepec",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "seguridad-ia",
+    "day": "2026-11-25",
+    "date": "Miércoles 25 de noviembre de 2026",
+    "time": "10:40",
+    "duration": "50 minutos",
+    "format": "Conferencia magistral",
+    "title": "Conectar, proteger y evolucionar: seguridad informática en la era de la inteligencia artificial",
+    "speakers": [
+      {
+        "name": "Ing. Sergio Cruz Molina",
+        "photo": "images/sergio-cruz.jpg"
+      }
+    ],
+    "place": "Centro Cultural Xicotepec",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "ml-salud",
+    "day": "2026-11-25",
+    "date": "Miércoles 25 de noviembre de 2026",
+    "time": "12:00",
+    "duration": "50 minutos",
+    "format": "Conferencia magistral",
+    "title": "Machine Learning: aplicaciones en la salud",
+    "speakers": [
+      {
+        "name": "Dra. Abril Valeria Uriarte Arcia",
+        "photo": "images/abril-uriarte.jpg"
+      }
+    ],
+    "place": "Centro Cultural Xicotepec",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada"
+  },
+  {
+    "id": "diagnostico-aumentado",
+    "day": "2026-11-25",
+    "date": "Miércoles 25 de noviembre de 2026",
+    "time": "12:50",
+    "duration": "50 minutos",
+    "format": "Conferencia magistral",
+    "title": "La transición hacia el diagnóstico Médico Aumentado por IA",
+    "speakers": [
+      {
+        "name": "Dr. Antonio Alarcón Paredes",
+        "photo": "images/antonio-alarcon.jpg"
+      }
+    ],
+    "place": "Centro Cultural Xicotepec",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "apnea-sueno",
+    "day": "2026-11-25",
+    "date": "Miércoles 25 de noviembre de 2026",
+    "time": "13:40",
+    "duration": "50 minutos",
+    "format": "Conferencia magistral",
+    "title": "Descifrando el sueño: El impacto de la Inteligencia Artificial en la Apnea Obstructiva",
+    "speakers": [
+      {
+        "name": "Dr. Elías Jesús Ventura Molina",
+        "photo": "images/elias-ventura.jpg"
+      }
+    ],
+    "place": "Centro Cultural Xicotepec",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada"
+  },
+  {
+    "id": "el-frenon",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "09:00",
+    "duration": "30 minutos",
+    "format": "Conferencia magistral",
+    "title": "EL FRENÓN",
+    "speakers": [
+      {
+        "name": "Duilio Jared Carrillo González",
+        "photo": "images/duilio.jpg"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada"
+  },
+  {
+    "id": "ia-tu-sabes",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "10:30",
+    "duration": "30 minutos",
+    "format": "Conferencia magistral",
+    "title": "IA- ¿tú sabes ?",
+    "speakers": [
+      {
+        "name": "L.S.C.A. Raúl Eduardo Gonzalez Argote",
+        "photo": "images/raul-gonzalez.png"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "copilotos-aula",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "11:10",
+    "duration": "30 minutos",
+    "format": "Conferencia magistral",
+    "title": "Copilotos en el Aula: Código, Algoritmos y el Futuro de la Educación con IA",
+    "speakers": [
+      {
+        "name": "Ing. Fernando Alberto Aguilar Cano",
+        "photo": "images/fernando-aguilar.jpg"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "escuela-vienes",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "12:45",
+    "duration": "45 minutos",
+    "format": "Conferencia magistral",
+    "title": "¿De qué escuela vienes?",
+    "speakers": [
+      {
+        "name": "I.T.I.C. Rodolfo J. Cuevas Cabrera",
+        "photo": "images/rodolfo-cuevas.png"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "codigo-dato",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "13:30",
+    "duration": "45 minutos",
+    "format": "Conferencia magistral",
+    "title": "Del Código al Dato: Construyendo la Tecnología del Futuro",
+    "speakers": [
+      {
+        "name": "Ing. Uriel Arturo Leal Romero",
+        "photo": "images/uriel-leal.png"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "personas-procesos",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "14:15",
+    "duration": "45 minutos",
+    "format": "Conferencia magistral",
+    "title": "Más Allá del Producto: Personas, Procesos e Innovación",
+    "speakers": [
+      {
+        "name": "I.T.I.C. Edith Calva Pacheco",
+        "photo": "images/edith-calva.png"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "late",
+    "statusLabel": "Inasistencia / retardo"
+  },
+  {
+    "id": "ecosistemas-digitales",
+    "day": "2026-11-27",
+    "date": "Viernes 27 de noviembre de 2026",
+    "time": "15:00",
+    "duration": "45 minutos",
+    "format": "Conferencia magistral",
+    "title": "Ecosistemas Digitales",
+    "speakers": [
+      {
+        "name": "M.B.A. Perla Salcedo Sánchez",
+        "photo": "images/perla-salcedo.png"
+      }
+    ],
+    "place": "Cancha techada de la UTXJ",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada"
+  },
+  {
+    "id": "taller-noe-aguilar",
+    "day": "2026-11-24",
+    "date": "Martes 24 de noviembre de 2026",
+    "time": "13:00",
+    "duration": "4 horas",
+    "format": "Taller",
+    "title": "Error 500: tic, tac, $$",
+    "speakers": [
+      {
+        "name": "Ing. Noé Aguilar Farias",
+        "photo": null
+      }
+    ],
+    "place": "Laboratorio de Cómputo 3",
+    "status": "ok",
+    "statusLabel": "Asistencia registrada",
+    "takeaway": "Concluyo que un error 500 puede afectar más que el funcionamiento de una aplicación: también puede consumir tiempo y recursos. Por eso quiero entender su causa antes de aplicar una solución.",
+    "reflection": {
+      "interests": [
+        "Cómo diagnosticar errores 500 en una aplicación",
+        "El tiempo y los costos que una falla puede generar para un proyecto"
+      ],
+      "goal": "Analizar un error 500 en una aplicación de práctica, registrar su causa y comprobar que la solución evite que vuelva a ocurrir."
+    }
+  }
+]
